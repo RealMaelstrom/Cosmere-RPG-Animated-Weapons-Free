@@ -1,0 +1,64 @@
+{
+  "id": "cosmere-rpg-animated-weapons-free",
+  "title": "Cosmere RPG Animated Weapons (FREE)",
+  "version": "1.0.0.0",
+"manifest": "https://github.com/RealMaelstrom/Cosmere-RPG-Animated-Weapons-Free/releases/latest/download/module.json",
+"download": "https://github.com/RealMaelstrom/Cosmere-RPG-Animated-Weapons-Free/releases/download/1.0.0.0/module.zip",
+  "compatibility": {
+    "minimum": "12",
+    "verified": "12"
+  },
+  "relationships": {
+    "requires": [
+      {
+        "id": "JB2A_DnD5e",
+        "type": "module",
+        "compatibility": {}
+      },
+      {
+        "id": "sequencer",
+        "type": "module",
+        "compatibility": {}
+      },
+      {
+        "id": "socketlib",
+        "type": "module",
+        "compatibility": {}
+      }
+    ]
+  },
+  "description": "Animation Macros for the Cosmere RPG that use the free JB2A module. Please check primary module for instructions.",
+  "authors": [
+    {
+      "name": "Maelstrom",
+      "discord": "Maelstrom#1975",
+      "flags": {}
+    }
+  ],
+  "packs": [
+    {
+      "name": "animated-weapons-free",
+      "label": "Animated Weapons (FREE)",
+      "path": "packs/animated-weapons-free",
+      "type": "Item",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      },
+      "system": "cosmere-rpg",
+      "flags": {}
+    },
+    {
+      "name": "weapon-animation-macros-free",
+      "label": "Weapon Animation Macros (FREE)",
+      "path": "packs/weapon-animation-macros-free",
+      "type": "Macro",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      },
+      "system": "cosmere-rpg",
+      "flags": {}
+    }
+  ]
+}
